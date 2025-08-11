@@ -1,0 +1,2 @@
+import math
+print('sqrt(16)=', math.sqrt(16))

@@ -1,0 +1,3 @@
+NOTE: A proper Spring Boot REST API requires Maven/Gradle and dependencies.
+This file contains a minimal guide and a sample Main class skeleton.
+See README for instructions and sample code snippet.

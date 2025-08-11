@@ -1,0 +1,8 @@
+NOTE: This file is a placeholder text file explaining JDBC steps.
+To run a JDBC example you need JDBC driver jar for your DB (e.g., sqlite-jdbc or MySQL connector).
+Example skeleton (not a runnable single-file without driver):
+// import java.sql.*;
+// Connection conn = DriverManager.getConnection("jdbc:sqlite:/path/to/db");
+// Statement st = conn.createStatement();
+// ResultSet rs = st.executeQuery("SELECT 1");
+// ...
